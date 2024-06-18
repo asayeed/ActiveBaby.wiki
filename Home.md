@@ -5,7 +5,25 @@ Welcome to the ActiveBaby wiki!
 # Meeting Notes
 
 ### 2024-06-18
+**QA with the elc-BERT authors**
 
+Q: What's the difference with BERT?
+
+A: BERT tokenizer has the unknown tokens.
+
+Q: Is it better?
+
+A: It's unclear.
+
+Q: How about the data loader?
+
+A: Implementations are available as a model ckpt on [[Hugging Face](https://huggingface.co/lgcharpe/ELC_BERT_small_baby_10M/tree/main)](https://huggingface.co/lgcharpe/ELC_BERT_small_baby_10M/tree/main).
+
+Q: How can it be evaluated with [[babyLM 2023 evaluation pipeline](https://github.com/babylm/evaluation-pipeline-2023)](https://github.com/babylm/evaluation-pipeline-2023)?
+
+A: As long as it is compatible with Hugging Face.
+
+**Note from Sharid:** Check the first paper on visual grounding. There's a paper about their submission this year on arXiv.
 
 
 
@@ -40,7 +58,7 @@ mean 8.96 median 5 stdev 17 max 530
 
 
 
-## Timeline
+### Timeline
 
 **March 30 2024:** Training data released  
 **April 30 2024:** Evaluation pipeline released  
